@@ -43,7 +43,7 @@ six==1.16.0
 stack-data==0.6.3
 sympy==1.12
 threadpoolctl==3.3.0
-torch==2.2.1
+torch==2.6.0
 torchaudio==2.2.1
 torchvision==0.17.1
 tornado==6.4
